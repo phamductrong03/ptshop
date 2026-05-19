@@ -1,0 +1,1 @@
+<?php $cat_id = 8; include("../includes/category_page.php"); ?>
